@@ -10,7 +10,7 @@ jobs:
     
     steps:
       - name: Check out code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v5
 
       - name: Setup vcpkg
         uses: lukka/run-vcpkg@v11
