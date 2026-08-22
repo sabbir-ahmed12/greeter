@@ -4,9 +4,11 @@
     "name": "_base",
     "hidden": true,
     "binaryDir": "${sourceDir}/build",
-    "toolchainFile":
-      "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
-    }
+    "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
+  }, {
+    "name": "default",
+    "displayName": "Default Config",
+    "inherits": "_base"
   }, {
       "name": "tidy",
       "displayName": "Clang-Tidy Checks",
