@@ -6,12 +6,6 @@
     "binaryDir": "${sourceDir}/build",
     "toolchainFile":
       "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake"
-  }, {
-    "name": "default",
-    "displayName": "Default Config",
-    "inherits": "_base",
-    "cacheVariables": {
-      "VCPKG_TARGET_TRIPLET": "x64-mingw-static"
     }
   }, {
       "name": "tidy",
